@@ -1,0 +1,27 @@
+# حجم المكان (بلوك × بلوك)
+arena-size: 160
+# كل كام ثانية العالم يتبني من جديد (300 = 5 دقايق)
+reset-seconds: 300
+# الأوامر الممنوعة جوه الساندبوكس (من غير /)
+blocked-commands:
+  - spawn
+  - rtp
+  - tpa
+  - tpahere
+  - tpaccept
+  - shop
+  - sell
+  - ah
+  - jobs
+  - setting
+  - settings
+  - kit
+  - kits
+  - bounty
+  - sethome
+  - home
+  # دول مش في طلبك، بس بيسمحوا بتهريب الحاجة أو الهروب
+  - back
+  - warp
+  - ec
+  - enderchest
